@@ -353,11 +353,29 @@ p{margin:0}a{color:var(--lt)}
 .split li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}
 .split li i{width:44px;height:44px;border-radius:50%;background:var(--dk);color:#fff;display:grid;place-items:center;font:800 16px Montserrat,sans-serif;font-style:normal}
 .split li b{display:block;font:700 17px Montserrat,sans-serif}.split li span{color:var(--mut);font-size:15.5px}
-@media(max-width:860px){.split .wrap{grid-template-columns:1fr}.split .ph{min-height:260px}}
+.split .ciclo{margin:0}.split .ciclo svg{display:block;width:100%;height:auto;border-radius:22px}
+@media(max-width:860px){.split .wrap{grid-template-columns:1fr}.split .ph{min-height:260px}.split .ciclo{max-width:520px;width:100%;margin:0 auto}}
 </style>
 <section class="band split" id="como" aria-labelledby="t-como">
   <div class="wrap">
-    <div class="ph rv" style="--img:url(img/checklist.jpg)" role="img" aria-label="Mão marcando itens de uma lista de verificação"></div>
+    <figure class="ciclo rv"><svg viewBox="0 0 540 480" role="img" aria-label="Ciclo de trabalho: conversa, diagnóstico, proposta e execução, em volta do objetivo de manter o seu negócio em dia com a fiscalização">
+<defs><linearGradient id="ciclo-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#386083"/><stop offset="1" stop-color="#4B98D3"/></linearGradient>
+<marker id="ciclo-m" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9z" fill="#fff"/></marker></defs>
+<rect width="540" height="480" rx="22" fill="url(#ciclo-g)"/>
+<g fill="none" stroke="#fff" stroke-width="3" opacity=".9" marker-end="url(#ciclo-m)">
+<path d="M311.3 90.8A150 150 0 0 1 414.2 193.7"/><path d="M414.2 276.3A150 150 0 0 1 311.3 379.2"/><path d="M228.7 379.2A150 150 0 0 1 125.8 276.3"/><path d="M125.8 193.7A150 150 0 0 1 228.7 90.8"/></g>
+<circle cx="270" cy="235" r="80" fill="#fff"/><circle cx="270" cy="198" r="17" fill="#2e9e5b"/><path d="M262 198l5 5 10-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Montserrat,Inter,sans-serif" text-anchor="middle"><text x="270" y="240" font-size="17" font-weight="800" fill="#223d56">Seu negócio</text><text x="270" y="261" font-size="17" font-weight="800" fill="#223d56">em dia</text><text x="270" y="281" font-size="11.5" fill="#506171" font-family="Inter,sans-serif">com a fiscalização</text></g>
+<g font-family="Montserrat,Inter,sans-serif" font-size="13.5" font-weight="800" text-anchor="middle" fill="#223d56">
+<g transform="translate(270 85)"><circle r="34" fill="#fff"/><path transform="translate(0 -1)" d="M-10-8h20a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-9l-6 5v-5h-5a3 3 0 0 1-3-3v-9a3 3 0 0 1 3-3z" fill="none" stroke="#386083" stroke-width="2.2" stroke-linejoin="round"/><circle cx="25" cy="-25" r="11" fill="#223d56"/><text x="25" y="-20.5" fill="#fff" font-size="12">1</text></g>
+<g transform="translate(420 235)"><circle r="34" fill="#fff"/><g fill="none" stroke="#386083" stroke-width="2.4" stroke-linecap="round"><circle cx="-3" cy="-3" r="8"/><path d="M3 3l8 8"/></g><circle cx="25" cy="-25" r="11" fill="#223d56"/><text x="25" y="-20.5" fill="#fff" font-size="12">2</text></g>
+<g transform="translate(270 385)"><circle r="34" fill="#fff"/><g fill="none" stroke="#386083" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M-8-11h11l6 6v16h-17z"/><path d="M3-11v6h6M-4 0h8M-4 5h8"/></g><circle cx="25" cy="-25" r="11" fill="#223d56"/><text x="25" y="-20.5" fill="#fff" font-size="12">3</text></g>
+<g transform="translate(120 235)"><circle r="34" fill="#fff"/><g fill="none" stroke="#386083" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="-9" y="-10" width="18" height="22" rx="2"/><path d="M-4-12h8v4h-8zM-5 2l3 3 6-7"/></g><circle cx="25" cy="-25" r="11" fill="#223d56"/><text x="25" y="-20.5" fill="#fff" font-size="12">4</text></g>
+<rect x="215" y="24" width="110" height="24" rx="12" fill="#223d56"/><text x="270" y="41" fill="#fff">Conversa</text>
+<rect x="365" y="281" width="110" height="24" rx="12" fill="#223d56"/><text x="420" y="298" fill="#fff">Diagnóstico</text>
+<rect x="215" y="430" width="110" height="24" rx="12" fill="#223d56"/><text x="270" y="447" fill="#fff">Proposta</text>
+<rect x="65" y="281" width="110" height="24" rx="12" fill="#223d56"/><text x="120" y="298" fill="#fff">Execução</text>
+</g></svg></figure>
     <div class="rv">
       <h2 id="t-como">Como funciona</h2>
       <p>Sem modelo copiado: cada documento descreve o que acontece de verdade no seu estabelecimento.</p>
