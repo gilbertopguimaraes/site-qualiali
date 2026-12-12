@@ -202,7 +202,11 @@ p{margin:0}a{color:var(--lt)}
 .svc .i{width:52px;height:52px;border-radius:50%;background:#e6f1fa;color:var(--dk);display:grid;place-items:center}
 .svc .i svg{width:26px;height:26px}
 .svc small{font:700 11.5px Montserrat,sans-serif;color:var(--lt);text-transform:uppercase;letter-spacing:.06em;margin-top:4px}
-.svc p{color:var(--mut);font-size:15.5px}
+.svc p{color:var(--mut);font-size:15.5px;flex:1}
+.svc h3 .sl{color:inherit;text-decoration:none}.svc h3 .sl::after{content:"";position:absolute;inset:0;border-radius:inherit;z-index:1}
+.svc .sm{display:inline-flex;align-items:center;gap:8px;font:700 15px Inter,sans-serif;color:var(--dk);text-decoration:none;margin-top:4px}
+.svc .sm svg{width:18px;height:18px;transition:transform .2s}.svc article:hover .sm svg{transform:translateX(4px)}
+.svc article:has(.sl):hover h3{color:var(--dk)}
 @media(max-width:1020px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.svc{grid-template-columns:1fr}}
 </style>
 <section class="band" id="servicos" aria-labelledby="t-serv">
@@ -526,7 +530,8 @@ textarea{min-height:110px;resize:vertical}
 
 <style>
 .foot{background:#16293b;color:#b9cbdb;padding:48px max(5vw,16px) 100px;font-size:14.5px}
-.foot .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px}
+.foot .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:28px}
+@media(max-width:1000px){.foot .wrap{grid-template-columns:1fr 1fr}}
 .foot img{height:44px;width:auto}
 .foot b{display:block;color:#fff;font:700 14px Montserrat,sans-serif;margin-bottom:10px}
 .foot a{color:#fff;text-decoration:none}.foot a:hover{text-decoration:underline}
@@ -540,6 +545,7 @@ textarea{min-height:110px;resize:vertical}
 <footer class="foot">
   <div class="wrap">
     <div><img src="img/logo-branco.svg" alt="QualiAli Consultoria em Alimentos" width="223" height="44"><p style="margin-top:14px">Consultoria de alimentos desde 2015. Responsável Técnico: Gilberto Pereira Guimarães, CRQ nº 02203228.</p></div>
+    <div><b>Serviços</b><ul><li><a href="alvara-sanitario/">Alvará sanitário</a></li><li><a href="selo-de-inspecao/">Selo de inspeção</a></li><li><a href="defesa-auto-de-infracao/">Defesa em auto de infração</a></li><li><a href="boas-praticas-pops-appcc/">Boas Práticas, POPs e APPCC</a></li><li><a href="rotulagem-de-alimentos/">Rotulagem de alimentos</a></li><li><a href="treinamento-boas-praticas/">Treinamento em Boas Práticas</a></li></ul></div>
     <div><b>Navegação</b><ul><li><a href="#servicos">Serviços</a></li><li><a href="#segmentos">Segmentos</a></li><li><a href="#atendimento">Formas de atendimento</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#duvidas">Dúvidas</a></li></ul></div>
     <div><b>Contato</b><ul><li>Ouro Preto, MG · Ouro Preto e região</li><li><a class="wa" href="https://wa.me/5531987513551">(31) 9 8751-3551</a></li><li>gilbertopguimaraes@gmail.com</li><li><a href="https://www.facebook.com/consultoriaqualiali">Facebook</a> · <a href="https://www.linkedin.com/in/gilbertoguimaraesalimentos">LinkedIn</a></li></ul></div>
   </div>
@@ -593,16 +599,16 @@ const ic={
  flask:'<path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7 15h10"/>'
 };
 const serv=[
- ['shield','Licenças','Alvará sanitário','Levantamento do que falta, adequação de estrutura e documentos e acompanhamento junto à Vigilância Sanitária até a liberação.'],
- ['seal','Registros','Selo de inspeção','Registro de estabelecimento e produtos no SIM, IMA, SISBI ou SIF, com projeto técnico e memorial descritivo.'],
- ['scale','Fiscalização','Defesa em autos de infração','Análise do auto, defesa administrativa ponto a ponto e resposta a termos de visita, com regularização em paralelo.'],
- ['doc','Documentação','Boas Práticas, POPs e APPCC','Manual de Boas Práticas, POPs e PPHOs escritos para a sua rotina, e plano APPCC para indústrias.'],
- ['tag','Produto','Rotulagem','Dizeres obrigatórios e tabela nutricional conforme a legislação da Anvisa e do MAPA aplicável ao produto.'],
+ ['shield','Licenças','Alvará sanitário','Levantamento do que falta, adequação de estrutura e documentos e acompanhamento junto à Vigilância Sanitária até a liberação.','alvara-sanitario'],
+ ['seal','Registros','Selo de inspeção','Registro de estabelecimento e produtos no SIM, IMA, SISBI ou SIF, com projeto técnico e memorial descritivo.','selo-de-inspecao'],
+ ['scale','Fiscalização','Defesa em autos de infração','Análise do auto, defesa administrativa ponto a ponto e resposta a termos de visita, com regularização em paralelo.','defesa-auto-de-infracao'],
+ ['doc','Documentação','Boas Práticas, POPs e APPCC','Manual de Boas Práticas, POPs e PPHOs escritos para a sua rotina, e plano APPCC para indústrias.','boas-praticas-pops-appcc'],
+ ['tag','Produto','Rotulagem','Dizeres obrigatórios e tabela nutricional conforme a legislação da Anvisa e do MAPA aplicável ao produto.','rotulagem-de-alimentos'],
  ['report','Documentos técnicos','Laudos, pareceres e relatórios','Laudos técnicos, pareceres e relatórios de adequação com não conformidade, exigência legal e plano de ação.'],
- ['people','Equipe','Treinamentos e auditorias educativas','Capacitação de manipuladores e proprietários no próprio local, com linguagem prática e certificado.'],
+ ['people','Equipe','Treinamentos e auditorias educativas','Capacitação de manipuladores e proprietários no próprio local, com linguagem prática e certificado.','treinamento-boas-praticas'],
  ['flask','Desenvolvimento','RT e novos produtos','Responsabilidade técnica quando a lei exige, formulação, padronização e ficha técnica de novos produtos.']
 ];
-document.getElementById('servList').innerHTML=serv.map(([i,s,t,d])=>`<article class="rv"><div class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${ic[i]}</svg></div><small>${s}</small><h3>${t}</h3><p>${d}</p></article>`).join('');
+document.getElementById('servList').innerHTML=serv.map(([i,s,t,d,u])=>`<article class="rv"><div class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${ic[i]}</svg></div><small>${s}</small><h3>${u?`<a class="sl" href="${u}/">${t}</a>`:t}</h3><p>${d}</p>${u?`<a class="sm" href="${u}/" aria-hidden="true" tabindex="-1">Saiba mais<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>`:''}</article>`).join('');
 const seg=['Restaurantes, bares e lanchonetes','Hotéis e pousadas','Padarias e confeitarias','Açougues','Hortifrúti','Fábricas de biscoitos e salgados','Fábricas de embutidos','Laticínios e queijarias','Abatedouros','Entrepostos de carnes, mel e queijo','Agroindústrias familiares','Cervejarias e alambiques'];
 document.getElementById('segList').innerHTML=seg.map(s=>`<li>${s}</li>`).join('');
 document.getElementById('f-seg').innerHTML+=seg.map(s=>`<option>${s}</option>`).join('');
