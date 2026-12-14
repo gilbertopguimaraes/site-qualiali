@@ -21,7 +21,7 @@ if(fine&&!rm){
 
 /* passo a passo em cartões coloridos com linha pontilhada */
 const cols=[['#e4f1fd','#c9e2f8'],['#fff3df','#fde0b4'],['#e6f8ea','#c4ecce'],['#fdeaf1','#f8d0de'],['#eef0fb','#dde1f6'],['#fff8dc','#fbeaa8']];
-const emoT={'Visita e diagnóstico':'🔎','Plano de adequação':'🗺️','Documentos':'📝','Acompanhamento até a liberação':'🚀','Diagnóstico e escolha da esfera':'🔎','Projeto técnico':'📐','Registro de produtos e rótulos':'🏷️','Programas de autocontrole':'📊','Vistoria e responsabilidade técnica':'🏅','Leitura do auto':'📄','Análise técnica':'🔬','Provas e correções':'📸','Defesa escrita':'⚖️','Regularização':'✅','Visita e levantamento':'🔎','Redação':'✍️','Implantação':'🧑‍🍳','Revisão periódica':'🔄','Envio do rótulo e da receita':'📨','Tabela nutricional':'🧮','Revisão completa':'🧐','Conferência final':'🖨️','Conversa inicial':'💬','Conteúdo sob medida':'✂️','Treinamento no local':'👩‍🏫','Certificado':'🎓'},emoF=['🔎','📝','🚀','✅','🎯','📌'];
+const emoT={'Visita e diagnóstico':'🔎','Plano de adequação':'🗺️','Documentos':'📝','Acompanhamento até a liberação':'🚀','Diagnóstico e escolha da esfera':'🔎','Projeto técnico':'📐','Registro de produtos e rótulos':'🏷️','Programas de autocontrole':'📊','Vistoria e responsabilidade técnica':'🏅','Leitura do auto':'📄','Análise técnica':'🔬','Provas e correções':'📸','Defesa escrita':'⚖️','Regularização':'✅','Visita e levantamento':'🔎','Redação':'✍️','Implantação':'🧑‍🍳','Revisão periódica':'🔄','Envio do rótulo e da receita':'📨','Tabela nutricional':'🧮','Revisão completa':'🧐','Conferência final':'🖨️','Conversa inicial':'💬','Conteúdo sob medida':'✂️','Treinamento no local':'👩‍🏫','Certificado':'🎓','Entendimento da demanda':'💬','Visita técnica':'🔎','Análise e fundamentação':'📚','Entrega do documento':'📑','Conversa e visita':'🤝','Plano de trabalho':'🗓️','Formulação e padronização':'🧪','Acompanhamento contínuo':'🔄'},emoF=['🔎','📝','🚀','✅','🎯','📌'];
 document.querySelectorAll('ol.steps').forEach(ol=>{
  ol.classList.add('fx');
  [...ol.children].forEach((li,i)=>{const [a,b]=cols[i%cols.length];li.style.setProperty('--c1',a);li.style.setProperty('--c2',b);
@@ -46,7 +46,7 @@ document.querySelectorAll('ol.steps').forEach(ol=>{
  if('IntersectionObserver' in window&&!rm){const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){ol.classList.add('in');io.disconnect();setTimeout(place,900);setTimeout(()=>ol.classList.add('done'),1700)}}),{threshold:.15});io.observe(ol)}else ol.classList.add('in','done');
 });
 /* Outros serviços: vitrine com fotos */
-const SV={'/alvara-sanitario/':['servico-alvara-card','🏪'],'/selo-de-inspecao/':['servico-selo-card','🥩'],'/defesa-auto-de-infracao/':['servico-defesa','⚖️'],'/boas-praticas-pops-appcc/':['servico-boas-praticas','📋'],'/rotulagem-de-alimentos/':['servico-rotulagem-card','🏷️'],'/treinamento-boas-praticas/':['servico-treinamento','👩‍🍳']};
+const SV={'/alvara-sanitario/':['servico-alvara-card','🏪'],'/selo-de-inspecao/':['servico-selo-card','🥩'],'/defesa-auto-de-infracao/':['servico-defesa','⚖️'],'/boas-praticas-pops-appcc/':['servico-boas-praticas','📋'],'/rotulagem-de-alimentos/':['servico-rotulagem-card','🏷️'],'/treinamento-boas-praticas/':['servico-treinamento','👩‍🍳'],'/laudos-e-pareceres/':['laudos-card','🔬'],'/responsavel-tecnico/':['industria','🧪']};
 document.querySelectorAll('.more .grid').forEach(g=>{
  const as=[...g.querySelectorAll('a')];g.classList.add('fxs');g.style.setProperty('--n',as.length);
  as.forEach(a=>{const s=SV[a.getAttribute('href')];if(!s)return;a.style.setProperty('--img',`url(/img/${s[0]}.jpg)`);a.insertAdjacentHTML('afterbegin',`<span class="fxs-e" aria-hidden="true">${s[1]}</span>`)});
@@ -65,7 +65,9 @@ const EM={
  'defesa-auto-de-infracao':{t1:['⚖️','📄','🛡️','✍️'],s1:['⏱️','📅','🧘','📞'],s2:['🔍','📑','⚖️','✍️'],s3:['📝','👀','📬'],'t-faq':['💡','🙋','❓'],'t-cta':['🧐','💸','🛑']},
  'boas-praticas-pops-appcc':{t1:['📋','🧼','🧤','🌡️','✅'],s1:['📘','🧽','🎯'],s2:['🏛️','📜','🔍'],s3:['👀','✍️','🧑‍🍳','✅'],'t-faq':['💡','🙋','❓'],'t-cta':['🤔','📖','✅']},
  'rotulagem-de-alimentos':{t1:['🏷️','🔍','🥫','📊'],s1:['⚠️','🔎','💸'],s2:['🏷️','📏','🥜','🔍'],s3:['📚','🏛️','📜'],s4:['💬','🔎','✅'],'t-faq':['💡','🙋','❓'],'t-cta':['🖨️','🛑','✅']},
- 'treinamento-boas-praticas':{t1:['👩‍🍳','🧼','🧤','🎓','🧑‍🍳'],s1:['🦠','🛡️','💪'],s2:['🧼','🌡️','🧤','🧽','🐀'],s3:['🏫','🧑‍🏫','📍'],s4:['📅','🎓','📜'],'t-faq':['💡','🙋','❓'],'t-cta':['👀','🕵️','✅']}
+ 'treinamento-boas-praticas':{t1:['👩‍🍳','🧼','🧤','🎓','🧑‍🍳'],s1:['🦠','🛡️','💪'],s2:['🧼','🌡️','🧤','🧽','🐀'],s3:['🏫','🧑‍🏫','📍'],s4:['📅','🎓','📜'],'t-faq':['💡','🙋','❓'],'t-cta':['👀','🕵️','✅']},
+ 'laudos-e-pareceres':{t1:['📑','🔬','🖊️','📊'],s1:['🏛️','🤝','🏗️','📈'],s2:['📝','📸','📋','✅'],s3:['💬','🔎','📚','📑'],'t-faq':['💡','🙋','❓'],'t-cta':['📨','🏛️','✅']},
+ 'responsavel-tecnico':{t1:['🧪','🏭','🥫','🧑‍🔬'],s1:['🏅','📜','🏭'],s2:['🧪','📋','🗓️','🏷️'],s3:['🤝','🗓️','🧪','🔄'],'t-faq':['💡','🙋','❓'],'t-cta':['💡','🚀','🥫']}
 };
 const pg=location.pathname.split('/').filter(Boolean)[0],sets=EM[pg];
 if(sets){const all=[];Object.keys(sets).forEach(id=>{const h=document.getElementById(id);if(!h)return;const s=document.createElement('span');s.className='emo';s.setAttribute('aria-hidden','true');s.textContent=sets[id][0];h.appendChild(s);all.push({s,l:sets[id],i:0})});
