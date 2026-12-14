@@ -64,7 +64,7 @@ p{margin:0}a{color:#2f78b3}
 .card p{color:var(--mut);font-size:15px;margin-top:8px}
 .card .btn{width:100%;margin-top:16px}
 .card .who{display:flex;gap:12px;align-items:center;margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--mut);line-height:1.4}
-.card .who img{width:40px;height:40px}
+.card .who img{width:40px;height:40px;flex:none}
 .card .who b{display:block;color:var(--ink);font:800 14.5px Montserrat,sans-serif}
 .facts{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15px}
 .facts li{display:flex;gap:10px;align-items:flex-start}
